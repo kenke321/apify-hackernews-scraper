@@ -1,0 +1,11 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Hacker News Scraper Output",
+  "properties": {
+    "items": {
+      "type": "string",
+      "title": "Scraped Hacker News Items",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}

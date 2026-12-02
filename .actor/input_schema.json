@@ -1,0 +1,49 @@
+{
+  "title": "Hacker News Search, Show HN & Jobs Scraper Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "queries": {
+      "title": "Search Keywords",
+      "type": "array",
+      "description": "Keywords to search on Hacker News (e.g., 'AI agent', 'SaaS', 'remote engineer'). Leave empty to fetch latest items for the chosen contentType.",
+      "editor": "stringList",
+      "default": ["AI agent"],
+      "prefill": ["AI agent"]
+    },
+    "contentType": {
+      "title": "Content Type",
+      "type": "string",
+      "description": "Filter by Hacker News item type.",
+      "editor": "select",
+      "enum": ["story", "show_hn", "ask_hn", "job", "comment"],
+      "enumTitles": ["Stories (All)", "Show HN (Launches)", "Ask HN (Questions & Pain Points)", "Jobs (YC & Hiring)", "Comments"],
+      "default": "story"
+    },
+    "sortBy": {
+      "title": "Sort Order",
+      "type": "string",
+      "description": "Sort by newest date or relevance.",
+      "editor": "select",
+      "enum": ["date", "relevance"],
+      "enumTitles": ["Newest First", "Most Relevant"],
+      "default": "date"
+    },
+    "minPoints": {
+      "title": "Minimum Points (Upvotes)",
+      "type": "integer",
+      "description": "Filter out low-signal posts by minimum Hacker News points (set 0 for all items).",
+      "default": 5,
+      "minimum": 0,
+      "maximum": 5000
+    },
+    "maxItems": {
+      "title": "Max Items to Extract",
+      "type": "integer",
+      "description": "Maximum number of unique Hacker News items to return.",
+      "default": 30,
+      "minimum": 1,
+      "maximum": 5000
+    }
+  }
+}

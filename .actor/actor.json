@@ -1,0 +1,17 @@
+{
+  "actorSpecification": 1,
+  "name": "hacker-news-jobs-leads-scraper",
+  "title": "Hacker News Search, Show HN & Jobs Scraper",
+  "description": "Fast Hacker News Scraper & Keyword Monitor via Algolia API. Extract stories, Show HN launches, Ask HN pain points, Who's Hiring jobs, and comments into clean AI/RAG-ready JSON & Markdown.",
+  "version": "1.0",
+  "meta": {
+    "templateId": "python-empty"
+  },
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "dockerfile": "../Dockerfile",
+  "readme": "../README.md"
+}
